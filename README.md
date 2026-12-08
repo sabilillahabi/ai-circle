@@ -22,6 +22,8 @@ Status is a dated snapshot, not live monitoring. Production activation is not pe
 - [RULES.md](RULES.md)
 - [DECISION_LOG.md](DECISION_LOG.md)
 - [ROADMAP.md](ROADMAP.md)
+- [BRAND_KIT.md](BRAND_KIT.md) — approved account assets and copy
+- [ACCOUNT_LAUNCH_PLAN.md](ACCOUNT_LAUNCH_PLAN.md) — readiness and launch checklist
 
 ## Templates
 - [Task assignment](templates/task_assignment.md)
